@@ -1,0 +1,39 @@
+PANDUAN PEMASANGAN CBT OFFLINE IPAS KELAS 5 SD RAJAWALI
+
+ISI APLIKASI
+- 40 soal pilihan ganda IPAS kelas 5 semester ganjil 2026/2027.
+- Materi: Di Mana Indonesia Berada; Majulah Daerahku; Harmoni dalam Ekosistem; Air Sumber Kehidupan.
+- Nilai maksimal 100 (nilai dihitung proporsional).
+- Hasil tersimpan di browser/perangkat masing-masing.
+- Dashboard Guru dapat melihat hasil pada perangkat yang sama dan mengekspor CSV/JSON.
+
+CARA UNGGAH KE GITHUB
+1. Ekstrak ZIP ini di komputer.
+2. Buat repository baru bernama CBT-IPAS-Rajawali (Public) di GitHub.
+3. Unggah ISI folder hasil ekstrak, bukan file ZIP. Pastikan index.html, questions.json,
+   manifest.webmanifest, sw.js, PANDUAN_PEMASANGAN.txt dan folder icons berada di root.
+4. Buka Settings > Pages.
+5. Pada Source pilih Deploy from a branch.
+6. Pilih Branch main dan folder /(root), lalu Save jika tombol aktif.
+7. Tunggu sampai tautan GitHub Pages muncul, lalu buka tautan tersebut saat online.
+
+CARA MENGGUNAKAN OFFLINE
+- Buka aplikasi melalui tautan HTTPS saat perangkat masih online.
+- Tunggu sampai halaman selesai dimuat, lalu buka kembali sekali.
+- Setelah aset tersimpan, aplikasi dapat dibuka tanpa internet pada browser/perangkat yang sama.
+- Untuk memasang di HP Android: Chrome > menu titik tiga > Tambahkan ke layar utama / Install app.
+
+PIN BAWAAN
+- PIN ujian siswa: 202627
+- PIN Dashboard Guru: 262626
+Ganti PIN di index.html sebelum publikasi dengan mengubah nilai EXAM_PIN dan TEACHER_PIN.
+Perlu diingat: repository Public membuat kode dan PIN di dalam aplikasi dapat dilihat orang lain.
+PIN pada aplikasi statis bukan pengamanan kuat untuk ujian berisiko tinggi.
+
+PENTING TENTANG HASIL
+Data disimpan secara lokal di browser/perangkat yang mengerjakan ujian, bukan otomatis
+terkirim ke guru. Buka Dashboard Guru pada perangkat tersebut, ekspor CSV/JSON, lalu
+kumpulkan file dari setiap perangkat untuk direkap. Jangan hapus data browser sebelum ekspor.
+
+DIREKOMENDASIKAN
+Uji coba dahulu menggunakan nama percobaan sebelum dipakai oleh seluruh siswa.
