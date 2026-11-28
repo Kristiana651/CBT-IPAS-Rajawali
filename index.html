@@ -23,7 +23,7 @@ table{border-collapse:collapse;width:100%;min-width:620px}th,td{text-align:left;
 @media(max-width:520px){.card{padding:16px}.grid{grid-template-columns:repeat(5,1fr)}.question{font-size:18px}.nav button{padding:12px 8px;font-size:14px}}
 </style></head>
 <body>
-<header><h1>UJIAN BAHASA INDONESIA KELAS 5</h1><p>SD RAJAWALI · SEMESTER 1 · TAHUN AJARAN 2026/2027</p></header>
+<header><h1>UJIAN IPAS KELAS 5</h1><p>SD RAJAWALI · SEMESTER 1 · TAHUN AJARAN 2026/2027</p></header>
 <main>
 <section id="home" class="card">
 <h2>Selamat Datang, Peserta Ujian!</h2>
@@ -79,6 +79,6 @@ $('teacherLogin').onclick=()=>{if($('teacherPin').value!==TEACHER_PIN){$('teache
 function drawResults(){let rows=getResults();$('resultCount').textContent='Jumlah peserta tersimpan di perangkat ini: '+rows.length;$('resultRows').innerHTML=rows.map((r,i)=>`<tr><td>${i+1}</td><td>${escapeHtml(r.name)}</td><td>${r.className}</td><td>${r.correct}/${r.total}</td><td><b>${r.score}</b></td><td>${escapeHtml(r.time)}</td></tr>`).join('')}
 function download(name,content,type){let a=document.createElement('a'),u=URL.createObjectURL(new Blob([content],{type}));a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}
 $('csvBtn').onclick=()=>{let rows=getResults(),head=['Nama','Kelas','Mata Pelajaran','Benar','Jumlah Soal','Nilai','Waktu'],data=rows.map(r=>[r.name,r.className,r.subject,r.correct,r.total,r.score,r.time]);let csv='\uFEFF'+[head,...data].map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(';')).join('\r\n');download('Rekap_CBT_IPAS_Rajawali.csv',csv,'text/csv;charset=utf-8')};
-$('jsonBtn').onclick=()=>download('Cadangan_CBT_Bahasa_Indonesia_Rajawali.json',JSON.stringify(getResults(),null,2),'application/json');
+$('jsonBtn').onclick=()=>download('Cadangan_CBT_IPAS_Rajawali.json',JSON.stringify(getResults(),null,2),'application/json');
 if(location.hash==='#guru')show('teacher');
 </script></body></html>
